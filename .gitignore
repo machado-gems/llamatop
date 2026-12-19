@@ -1,0 +1,9 @@
+# Build artifacts
+llamatop
+llamatop.o
+
+# Object files
+*.o
+
+# OS files
+.DS_Store
